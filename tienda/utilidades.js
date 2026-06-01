@@ -1,0 +1,4 @@
+
+function calcularTotalCarrito (productos = []) {
+
+}
